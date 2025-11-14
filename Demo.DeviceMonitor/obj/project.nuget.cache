@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "g9Ly25SwCGs=",
+  "success": true,
+  "projectFilePath": "D:\\workspace\\dotnet\\Demo.DeviceMonitor\\Demo.DeviceMonitor\\Demo.DeviceMonitor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\knigh\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.0\\communitytoolkit.mvvm.8.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}
