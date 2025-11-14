@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Demo.DeviceMonitor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+90464230a8ef46132f76d0a2a9591d6b7719585c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Demo.DeviceMonitor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Demo.DeviceMonitor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

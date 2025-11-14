@@ -33,3 +33,7 @@ D:\workspace\dotnet\Demo.DeviceMonitor\Demo.DeviceMonitor\obj\Debug\net8.0-windo
 D:\workspace\dotnet\Demo.DeviceMonitor\Demo.DeviceMonitor\obj\Debug\net8.0-windows\Demo.Dev.32D35A03.Up2Date
 D:\workspace\dotnet\Demo.DeviceMonitor\Demo.DeviceMonitor\obj\Debug\net8.0-windows\Controls\WaterProgress.g.cs
 D:\workspace\dotnet\Demo.DeviceMonitor\Demo.DeviceMonitor\obj\Debug\net8.0-windows\Controls\WaterProgress.baml
+D:\workspace\dotnet\Demo.DeviceMonitor\Demo.DeviceMonitor\bin\Debug\net8.0-windows\LiveCharts.dll
+D:\workspace\dotnet\Demo.DeviceMonitor\Demo.DeviceMonitor\bin\Debug\net8.0-windows\LiveCharts.Wpf.dll
+D:\workspace\dotnet\Demo.DeviceMonitor\Demo.DeviceMonitor\obj\Debug\net8.0-windows\Controls\Meter.g.cs
+D:\workspace\dotnet\Demo.DeviceMonitor\Demo.DeviceMonitor\obj\Debug\net8.0-windows\Controls\Meter.baml

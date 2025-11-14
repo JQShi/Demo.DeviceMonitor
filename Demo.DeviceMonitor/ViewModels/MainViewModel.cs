@@ -1,4 +1,5 @@
-﻿using CommunityToolkit.Mvvm.ComponentModel;
+﻿using System.Collections.ObjectModel;
+using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using Demo.DeviceMonitor.Models;
 
@@ -203,7 +204,23 @@ public partial class MainViewModel : ObservableObject
         CurrentImage = DeviceTypeList[0].Image;
         CurrentDeviceModelList =  DeviceTypeList[0].DeviceList;
 
+        InitAlarmModelList();
     }
+
+
+    private void InitAlarmModelList()
+    {
+        AlarmModelList.Clear();
+        var list = Enumerable.Range(1, 10).Select(x => new AlarmModel()
+        {
+            Index = x,
+            Time = DateTime.Now.ToString("MM-dd HH:mm"),
+            Msg = "加工中心故障",
+            State = "紧急"
+        }).ToList();
+        list.ForEach(x => AlarmModelList.Add(x));
+    }
+    
 
     [RelayCommand]
     private void Navigation(string arg)
@@ -218,4 +235,7 @@ public partial class MainViewModel : ObservableObject
     [ObservableProperty]
     private List<DeviceModel> _currentDeviceModelList;
 
+    [ObservableProperty]
+    private ObservableCollection<AlarmModel> _alarmModelList = new ObservableCollection<AlarmModel>();
+    
 }

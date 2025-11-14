@@ -8,7 +8,8 @@
     ".NETCoreApp,Version=v8.0": {
       "Demo.DeviceMonitor/1.0.0": {
         "dependencies": {
-          "CommunityToolkit.Mvvm": "8.4.0"
+          "CommunityToolkit.Mvvm": "8.4.0",
+          "LiveCharts.Wpf": "0.8.1.1"
         },
         "runtime": {
           "Demo.DeviceMonitor.dll": {}
@@ -19,6 +20,25 @@
           "lib/net8.0/CommunityToolkit.Mvvm.dll": {
             "assemblyVersion": "8.4.0.0",
             "fileVersion": "8.4.0.1"
+          }
+        }
+      },
+      "LiveCharts/0.8.1.1": {
+        "runtime": {
+          "lib/net40/LiveCharts.dll": {
+            "assemblyVersion": "0.8.1.1",
+            "fileVersion": "0.8.1.1"
+          }
+        }
+      },
+      "LiveCharts.Wpf/0.8.1.1": {
+        "dependencies": {
+          "LiveCharts": "0.8.1.1"
+        },
+        "runtime": {
+          "lib/net45/LiveCharts.Wpf.dll": {
+            "assemblyVersion": "0.8.1.1",
+            "fileVersion": "0.8.1.1"
           }
         }
       }
@@ -36,6 +56,20 @@
       "sha512": "sha512-tqVU8yc/ADO9oiTRyTnwhFN68hCwvkliMierptWOudIAvWY1mWCh5VFh+guwHJmpMwfg0J0rY+yyd5Oy7ty9Uw==",
       "path": "communitytoolkit.mvvm/8.4.0",
       "hashPath": "communitytoolkit.mvvm.8.4.0.nupkg.sha512"
+    },
+    "LiveCharts/0.8.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8jghmzbP9nInGrCwToDCDk7Wh3DQ82emOmCvGV/OeQZyvNI1grsJoMvblxzEwOQ/orOqYQnIQlpscsAeDk+EAw==",
+      "path": "livecharts/0.8.1.1",
+      "hashPath": "livecharts.0.8.1.1.nupkg.sha512"
+    },
+    "LiveCharts.Wpf/0.8.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-daAZISw5L0XZ999oIk74eK9+zKsNPKNVdcsm+ESCaVswnckQOfDB3MNKtDo4YhgcS/oiSTC+D/ds5whyCWjr4A==",
+      "path": "livecharts.wpf/0.8.1.1",
+      "hashPath": "livecharts.wpf.0.8.1.1.nupkg.sha512"
     }
   }
 }

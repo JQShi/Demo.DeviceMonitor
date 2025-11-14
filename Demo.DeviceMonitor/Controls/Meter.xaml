@@ -1,0 +1,20 @@
+﻿<UserControl x:Class="Demo.DeviceMonitor.Controls.Meter"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:Demo.DeviceMonitor.Controls"
+             mc:Ignorable="d"
+             Width="200" Height="200"
+             d:DesignHeight="200" d:DesignWidth="200">
+    <Grid Height="200" Width="200">
+        <Canvas x:Name="Scale"></Canvas>
+        <Path x:Name="ProgressBackground" Stroke="#2FFF" StrokeThickness="6"></Path>
+        <Path x:Name="ProgressForeground" Stroke="#881FDCF5" StrokeThickness="6"></Path>
+        <StackPanel HorizontalAlignment=" Center" VerticalAlignment="Center">
+            <TextBlock Text="247" FontFamily="{DynamicResource JinBuTi}"
+                       FontSize="20" Foreground="#1FDCF5"></TextBlock>
+            <TextBlock Text="件/分钟" Foreground="#5FFF"></TextBlock>
+        </StackPanel>
+    </Grid>
+</UserControl>
